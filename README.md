@@ -1,3 +1,61 @@
+
+##Project Description
+
+The Meme Generator is a React-based web application that allows users to create custom memes by adding text to any image URL. Users can input top and bottom text, choose a font size, and instantly generate a meme preview. The project demonstrates the use of React state management, event handling, and dynamic styling using styled-components. 
+
+##Features
+
+🖼️ Add any image using URL
+
+✏️ Customize top and bottom text
+
+🔠 Select different font sizes
+
+⚡ Instant meme preview on button click
+
+🎨 Styled using styled-components
+
+📱 Responsive design for different screen sizes
+
+🔄 Controlled form inputs using React state
+
+##Technologies Used
+
+React JS – Component-based UI development
+
+JavaScript (ES6+) – Logic and event handling
+
+CSS-in-JS (styled-components) – Styling components
+
+HTML5 – Structure
+
+Node.js & npm – Package management
+
+##Installation Steps
+
+1. Clone the repository git clone https://github.com/PANJAMYNASAIRAM/Photo-Generator.git
+2. Go to project folder "cd Photo-Generator"
+3. Install dependencies "npm install"
+4. Start the project "npm start"
+
+##Live Demo
+
+https://PANJAMYNASAIRAM.github.io/Photo-Generator
+
+##🚀 How It Works
+
+Enter an Image URL
+
+Add Top Text and Bottom Text
+
+Choose a Font Size
+
+Click Generate
+
+🎉 Your meme is displayed instantly
+
+
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
